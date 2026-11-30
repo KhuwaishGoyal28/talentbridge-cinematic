@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hunt Global — Building companies for an autonomous world</title>
+<meta name="description" content="Hunt Global is a Singapore-headquartered group that combines permanent capital, technology and operating capability to build companies for an autonomous world.">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="Hunt Global — Building companies for an autonomous world">
+<meta property="og:description" content="Capital, technology and operating capability under one house. Governed from Singapore.">
+<meta property="og:image" content="public/img/sg-night.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+</head>
+<body>
+
+<!-- loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-word"><span>HUNT</span><span>GLOBAL</span></div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+  <p class="mono loader-count"><span id="loaderNum">0</span>%</p>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"><div class="cursor-ring"><span class="cursor-label" id="cursorLabel"></span></div><div class="cursor-dot"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- hover preview for works list -->
+<div class="peek" id="peek" aria-hidden="true"><div class="peek-in" id="peekIn"></div></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo" aria-label="Hunt Global, back to top">HUNT<b>GLOBAL</b></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#works" class="mono">Companies</a>
+    <a href="#practice" class="mono">Practice</a>
+    <a href="#about" class="mono">About</a>
+    <a href="#presence" class="mono">Presence</a>
+  </nav>
+  <a href="#contact" class="nav-cta mono magnetic"><span>Let’s talk</span></a>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
+</header>
+
+<div class="sheet" id="sheet" hidden>
+  <nav aria-label="Mobile">
+    <a href="#works">Companies</a>
+    <a href="#practice">Practice</a>
+    <a href="#featured">Biltflow</a>
+    <a href="#about">About</a>
+    <a href="#presence">Presence</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p class="mono sheet-foot"><a href="mailto:hello@huntglobal.co">hello@huntglobal.co</a><span>Singapore · Group HQ</span></p>
+</div>
+
+<main id="top">
+
+<!-- ============ 1. CINEMATIC HERO ============ -->
+<section class="hero" id="hero" aria-label="Hunt Global">
+  <div class="hero-stage">
+    <div class="hero-film" id="heroFilm">
+      <video id="heroVid" muted playsinline loop autoplay preload="auto" poster="public/img/sg-night.jpg">
+        <source src="public/vid/hero-sunrise.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+    </div>
+
+    <div class="hero-type" id="heroType" aria-hidden="true">
+      <div class="ht-row ht-a"><span class="ht-word" id="htHunt">HUNT</span></div>
+      <div class="ht-row ht-b"><span class="ht-word" id="htGlobal">GLOBAL</span></div>
+    </div>
+
+    <div class="hero-meta">
+      <p class="mono hm-tl"><span class="dot"></span> Singapore · Group HQ</p>
+      <p class="mono hm-tr" id="sgClock">SGT --:--</p>
+      <div class="hero-copy">
+        <h1 class="hero-h"><span class="mask"><span>Building companies for</span></span> <span class="mask"><span><em>an autonomous world</em></span></span></h1>
+        <div class="hero-cta">
+          <a href="#works" class="btn btn-fill magnetic" data-cursor="Explore"><span>Explore the work</span><i>&darr;</i></a>
+          <a href="#contact" class="btn btn-line magnetic"><span>Contact</span></a>
+        </div>
+      </div>
+      <div class="scroll-hint mono" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </div>
+
+    <div class="hero-reveal" id="heroReveal">
+      <p class="mono">The house</p>
+      <p class="hr-line">Capital, technology and operating capability <em>under one house.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. INTRODUCTION ============ -->
+<section class="intro" id="intro">
+  <div class="wrap">
+    <p class="mono label">Hunt Global</p>
+    <h2 class="intro-h" data-words>We invest our own capital, build from within and develop proprietary technology <em>designed to compound.</em></h2>
+    <div class="intro-grid">
+      <p class="intro-p rise">Orchestrated from Singapore. Scaling globally across APAC, MENA, UK/Europe and North America.</p>
+      <dl class="stats">
+        <div class="rise"><dt class="mono">Portfolio companies</dt><dd data-count="5">0</dd></div>
+        <div class="rise"><dt class="mono">Team worldwide</dt><dd data-count="120" data-suffix="+">0</dd></div>
+        <div class="rise"><dt class="mono">Operating regions</dt><dd data-count="4">0</dd></div>
+        <div class="rise"><dt class="mono">Patents filed</dt><dd data-count="39" data-suffix="+">0</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. SELECTED WORKS = OPERATING COMPANIES ============ -->
+<section class="works" id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono label">Operating companies</p>
+      <h2 class="sec-h" data-words>Five companies. <em>One house.</em></h2>
+    </div>
+    <ul class="works-list" id="worksList">
+      <!-- rows rendered by main.js from COMPANIES -->
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 4. WHAT WE DO = PRACTICE ============ -->
+<section class="practice" id="practice">
+  <div class="wrap practice-wrap">
+    <div class="practice-left">
+      <p class="mono label">Practice areas</p>
+      <h2 class="sec-h" data-words>The convergence of capital, technology and <em>operating capability.</em></h2>
+      <ol class="pr-list" id="prList"><!-- rendered --></ol>
+    </div>
+    <div class="practice-right">
+      <div class="pr-media" id="prMedia"><!-- rendered --></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. FEATURED PROJECT EXPERIENCE ============ -->
+<section class="featured" id="featured">
+  <div class="ft-sticky">
+    <div class="ft-media">
+      <img src="public/img/pr-construction.jpg" alt="Construction site" loading="lazy" id="ftImg">
+      <div class="ft-shade"></div>
+    </div>
+    <div class="ft-head">
+      <p class="mono label">Featured company</p>
+      <img class="ft-logo" src="public/logos/biltflow.svg" alt="Biltflow">
+      <p class="mono ft-cat">Construction Intelligence · Global Operations</p>
+    </div>
+    <div class="ft-steps" id="ftSteps">
+      <article class="ft-step on" data-step="0">
+        <p class="mono">Overview</p>
+        <h3>The AI operating system for <em>construction.</em></h3>
+        <p>BiltFlow OS™ connects every team, document, estimate, and supplier into one intelligent agentic workflow, from site discovery to project closeout.</p>
+      </article>
+      <article class="ft-step" data-step="1">
+        <p class="mono">The problem</p>
+        <h3>A fragmented industry, <em>unified.</em></h3>
+        <p>BiltFlow OS™ is designed to unify the fragmented construction industry, bringing transparency and control to complex projects.</p>
+      </article>
+      <article class="ft-step" data-step="2">
+        <p class="mono">The system</p>
+        <h3>One intelligent <em>agentic workflow.</em></h3>
+        <ul class="chips"><li>BiltFlow OS™</li><li>Agentic workflow</li><li>Commercial intelligence</li><li>Data modeling</li><li>Operational oversight</li></ul>
+      </article>
+      <article class="ft-step" data-step="3">
+        <p class="mono">Reach</p>
+        <h3>From site discovery to <em>project closeout.</em></h3>
+        <p>Operating globally, Biltflow provides commercial intelligence, data modeling, and operational oversight.</p>
+        <a href="https://biltflow.com/" target="_blank" rel="noopener" class="btn btn-line magnetic"><span>Visit Biltflow</span><i>&nearr;</i></a>
+      </article>
+    </div>
+    <div class="ft-progress" aria-hidden="true"><i id="ftBar"></i></div>
+  </div>
+</section>
+
+<!-- ============ 6. ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about-hero">
+    <div class="about-img" data-parallax><img src="public/img/sg-night.jpg" alt="Singapore skyline at night" loading="lazy"></div>
+    <div class="wrap about-over">
+      <p class="mono label">About Hunt Global</p>
+      <h2 class="about-h" data-words>The Heart. <em>Governed from Singapore.</em></h2>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="about-lede rise">Capital, technology and operating capability under one house. We don’t advise from the sidelines: our 120+ team works inside every venture, forming companies, developing commercial models and scaling operating infrastructure.</p>
+    <div class="principles" id="principles"><!-- rendered --></div>
+  </div>
+  <div class="marquee" aria-label="Our values">
+    <div class="marquee-track" id="marquee"></div>
+  </div>
+</section>
+
+<!-- ============ 6b. GLOBAL PRESENCE ============ -->
+<section class="presence" id="presence">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono label">Global presence</p>
+      <h2 class="sec-h" data-words>Governed from Singapore. Delivering autonomous intelligence <em>to the world.</em></h2>
+    </div>
+    <div class="cities" id="cities"><!-- rendered --></div>
+    <div class="regions" id="regions"><!-- rendered --></div>
+  </div>
+</section>
+
+<!-- ============ 7. CONTACT ============ -->
+<section class="contact" id="contact">
+  <canvas class="contact-fx" id="contactFx" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="mono label">Contact</p>
+    <h2 class="contact-h"><span class="mask"><span>Let’s build</span></span><span class="mask"><span><em>what comes next.</em></span></span></h2>
+    <div class="contact-grid">
+      <div class="contact-info rise">
+        <p>For investment opportunities, strategic partnerships and portfolio enquiries, speak with Hunt Global.</p>
+        <a class="contact-mail magnetic" href="mailto:hello@huntglobal.co" data-cursor="Write">hello@huntglobal.co</a>
+        <p class="mono">Level 8, 2 Venture Drive<br>Singapore 608526</p>
+        <p class="mono"><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn &nearr;</a></p>
+      </div>
+      <form class="form rise" id="contactForm" novalidate>
+        <div class="field"><input id="fName" name="name" required autocomplete="name" placeholder=" "><label for="fName">Your name</label></div>
+        <div class="field"><input id="fEmail" name="email" type="email" required autocomplete="email" placeholder=" "><label for="fEmail">Email</label></div>
+        <div class="field">
+          <select id="fTopic" name="topic" required>
+            <option value="Investment opportunity">Investment opportunity</option>
+            <option value="Strategic partnership">Strategic partnership</option>
+            <option value="Portfolio enquiry">Portfolio enquiry</option>
+            <option value="Careers">Careers</option>
+          </select>
+          <label for="fTopic" class="fixed">Topic</label>
+        </div>
+        <div class="field"><textarea id="fMsg" name="message" rows="3" required placeholder=" "></textarea><label for="fMsg">Message</label></div>
+        <button type="submit" class="btn btn-fill magnetic"><span>Send message</span><i>&rarr;</i></button>
+        <p class="form-note mono" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 8. FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <p class="mono h">Hunt Global</p>
+        <p>Level 8, 2 Venture Drive<br>Singapore 608526</p>
+        <a href="mailto:hello@huntglobal.co">hello@huntglobal.co</a>
+      </div>
+      <div>
+        <p class="mono h">Explore</p>
+        <a href="#works">Companies</a><a href="#practice">Practice</a><a href="#featured">Biltflow</a><a href="#about">About</a><a href="#presence">Global presence</a><a href="#contact">Contact</a>
+      </div>
+      <div>
+        <p class="mono h">Companies</p>
+        <a href="https://biltflow.com/" target="_blank" rel="noopener">Biltflow</a>
+        <a href="https://replaice.ai/" target="_blank" rel="noopener">Replaice Technologies</a>
+        <a href="https://huntjobs.ai/" target="_blank" rel="noopener">HuntJobs</a>
+        <span>Northstar</span>
+        <a href="https://tribeapp.com.au/" target="_blank" rel="noopener">Tribe</a>
+      </div>
+      <div>
+        <p class="mono h">Social</p>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <p class="foot-word" aria-hidden="true">HUNT GLOBAL</p>
+    <div class="foot-bottom mono">
+      <span>© 2026 Hunt Global PTE Ltd. All rights reserved.</span>
+      <a href="#top" class="to-top">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+
+<!-- case study overlay -->
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
+  <div class="case-scroll" id="caseScroll">
+    <button class="case-close mono magnetic" id="caseClose" aria-label="Close case study"><span>Close</span> &times;</button>
+    <div class="case-hero" id="caseHero"></div>
+    <div class="wrap case-body" id="caseBody"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js?v=3"></script>
+</body>
+</html>
