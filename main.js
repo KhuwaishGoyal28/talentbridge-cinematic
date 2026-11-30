@@ -1,4 +1,4 @@
-/* Hunt Global — Sample 10 "Cinematic". GSAP + ScrollTrigger + Lenis. All copy from huntglobal.co. */
+/* Talentbridge — Sample 10 "Cinematic". GSAP + ScrollTrigger + Lenis. All copy from talentbridge.co. */
 (() => {
 'use strict';
 const $ = (s, r = document) => r.querySelector(s);
@@ -9,7 +9,7 @@ const DESK = () => innerWidth > 900;
 const hasGsap = typeof gsap !== 'undefined';
 if (hasGsap) gsap.registerPlugin(ScrollTrigger);
 
-/* ---------------- DATA (huntglobal.co) ---------------- */
+/* ---------------- DATA (talentbridge.co) ---------------- */
 const COMPANIES = [
   { id: 'biltflow', name: 'Biltflow', cat: 'Construction Intelligence', loc: 'Global Operations', logo: 'public/logos/biltflow.svg', img: 'public/img/pr-construction.jpg', vid: null, site: 'https://biltflow.com/',
     story: 'One intelligent agentic workflow.', head: 'The AI operating system for construction.',
@@ -23,9 +23,9 @@ const COMPANIES = [
     story: 'Your next opportunity, delivered in a heartbeat.', head: 'AI-powered talent matching at scale.',
     body: ['HuntJobs is a sophisticated talent marketplace leveraging AI to match top-tier professionals with employers globally. Delivering candidates in a heartbeat, the platform significantly reduces time-to-hire while improving retention outcomes.', 'Available on the App Store and Google Play, HuntJobs is utilized by major global companies and is a cornerstone of our human capital infrastructure.'],
     chips: ['AI matching', 'App Store', 'Google Play', 'Global employers'] },
-  { id: 'northstar', name: 'Northstar', full: 'Northstar Humanoids and Robotics', cat: 'Humanoids · Robotics', loc: 'Singapore · Bangalore · San Francisco', logo: null, img: 'public/img/aerial-sf.jpg', vid: 'public/vid/san-francisco.mp4', site: null,
+  { id: 'skyforge', name: 'Skyforge', full: 'Skyforge Humanoids and Robotics', cat: 'Humanoids · Robotics', loc: 'Singapore · Bangalore · San Francisco', logo: null, img: 'public/img/aerial-sf.jpg', vid: 'public/vid/san-francisco.mp4', site: null,
     story: 'Robust hardware. Proprietary AI.', head: 'Humanoids for industry.',
-    body: ['Northstar builds humanoid robotics and advanced operational intelligence specifically designed for industrial environments. We combine robust hardware engineering with proprietary AI models to automate physical tasks safely and efficiently.', 'Operating from San Francisco and Bangalore, with strict governance and orchestration from Singapore, Northstar represents the convergence of deep-tech talent and institutional capital.'],
+    body: ['Skyforge builds humanoid robotics and advanced operational intelligence specifically designed for industrial environments. We combine robust hardware engineering with proprietary AI models to automate physical tasks safely and efficiently.', 'Operating from San Francisco and Bangalore, with strict governance and orchestration from Singapore, Skyforge represents the convergence of deep-tech talent and institutional capital.'],
     chips: ['Humanoid robotics', 'Operational intelligence', 'Proprietary AI models', 'Industrial environments'] },
   { id: 'tribe', name: 'Tribe', cat: 'Property and Lifestyle Technology', loc: 'Global Operations', logo: 'public/logos/tribe.svg', img: 'public/img/aerial-sydney.jpg', vid: 'public/vid/sydney.mp4', site: 'https://tribeapp.com.au/',
     story: 'The entire rental journey, one connected platform.', head: 'The intelligent operating system for rental living.',
@@ -33,9 +33,9 @@ const COMPANIES = [
     chips: ['Leasing', 'Payments', 'Maintenance', 'Amenities', 'Resident services', 'AI assistants'] }
 ];
 const PRACTICES = [
-  { t: 'Investment', lead: 'Permanent Capital.', p: 'We deploy our own patient capital with complete alignment and active ownership.', cos: 'Biltflow · Replaice · HuntJobs · Northstar · Tribe', img: 'public/img/sg-arch.jpg' },
-  { t: 'Venture Building', lead: 'Operational Depth.', p: 'Our 120+ team works inside every venture — forming companies, developing commercial models and scaling operating infrastructure.', cos: 'Northstar · Tribe · HuntJobs', img: 'public/img/pr-venture.jpg' },
-  { t: 'Technology & Engineering', lead: 'IP at the Core.', p: 'We build proprietary systems designed to compound — 39+ patents filed across our portfolio.', cos: 'Replaice · HuntJobs · Northstar', img: 'public/img/pr-tech.jpg' },
+  { t: 'Investment', lead: 'Permanent Capital.', p: 'We deploy our own patient capital with complete alignment and active ownership.', cos: 'Biltflow · Replaice · HuntJobs · Skyforge · Tribe', img: 'public/img/sg-arch.jpg' },
+  { t: 'Venture Building', lead: 'Operational Depth.', p: 'Our 120+ team works inside every venture — forming companies, developing commercial models and scaling operating infrastructure.', cos: 'Skyforge · Tribe · HuntJobs', img: 'public/img/pr-venture.jpg' },
+  { t: 'Technology & Engineering', lead: 'IP at the Core.', p: 'We build proprietary systems designed to compound — 39+ patents filed across our portfolio.', cos: 'Replaice · HuntJobs · Skyforge', img: 'public/img/pr-tech.jpg' },
   { t: 'Construction Intelligence', lead: 'The AI operating system for construction.', p: 'BiltFlow OS™ connects every team, document, estimate, and supplier into one intelligent agentic workflow.', cos: 'Biltflow', img: 'public/img/pr-construction.jpg' }
 ];
 const PRINCIPLES = [
@@ -489,7 +489,7 @@ $('#contactForm').addEventListener('submit', e => {
   if (!ok) { note.textContent = 'Please fill in every field with a valid email.'; return; }
   const d = new FormData(f);
   const body = `Name: ${d.get('name')}\nEmail: ${d.get('email')}\nTopic: ${d.get('topic')}\n\n${d.get('message')}`;
-  location.href = `mailto:hello@huntglobal.co?subject=${encodeURIComponent(d.get('topic') + ' — ' + d.get('name'))}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:hello@talentbridge.co?subject=${encodeURIComponent(d.get('topic') + ' — ' + d.get('name'))}&body=${encodeURIComponent(body)}`;
   note.textContent = 'Opening your email app…';
 });
 
